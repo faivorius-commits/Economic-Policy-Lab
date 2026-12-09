@@ -57,7 +57,7 @@ const emptyTeamForm: TeamForm = {
   instagram_url: "",
 };
 
-const ADMIN_EMAIL = "members@economicpolicylab.org";
+const ADMIN_EMAIL = "admin@economicpolicylab.org";
 
 export default function Admin() {
   const navigate = useNavigate();
