@@ -1448,5 +1448,20 @@
   .events-page h1,
   .research-intro h1 {
     font-size: clamp(38px, 10vw, 52px);
-  }
+  }   
+}
+
+.events-eyebrow,
+.articles-intro .eyebrow,
+.research-intro .eyebrow,
+.team-hero .eyebrow,
+.join-hero .eyebrow {
+  display: block;
+  margin: 0 0 12px;
+  color: var(--epl-blue);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  line-height: 1.4;
+  text-transform: uppercase;
 }
