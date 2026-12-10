@@ -1,6 +1,5 @@
 
 import { useState } from "react";
-import "./Events.css";
 
 const event = {
   title: "Visit to the Indonesia Stock Exchange (BEI)",
