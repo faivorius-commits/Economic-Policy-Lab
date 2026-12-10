@@ -1326,3 +1326,97 @@
     animation-duration: 0.01ms !important;
   }
 }
+
+/* =========================================================
+   EPL — GLOBAL TYPOGRAPHY SYSTEM
+   Consistent headings across every page
+   ========================================================= */
+
+:root {
+  /* One font family for all page headings */
+  --epl-heading-font: "Playfair Display", Georgia, serif;
+
+  /* One font family for body content */
+  --epl-body-font: "Inter", "Manrope", Arial, sans-serif;
+
+  /* Shared heading sizes */
+  --epl-title-size: clamp(38px, 4vw, 48px);
+  --epl-subtitle-size: clamp(23px, 2.5vw, 28px);
+  --epl-section-size: 21px;
+  --epl-card-title-size: 19px;
+
+  --epl-heading-weight: 600;
+  --epl-heading-color: #25272b;
+}
+
+/* Main page titles */
+.articles-page h1,
+.events-page h1,
+.research-page h1,
+.team-page h1,
+.join-page h1 {
+  font-family: var(--epl-heading-font);
+  font-size: var(--epl-title-size);
+  font-weight: var(--epl-heading-weight);
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+  color: var(--epl-heading-color);
+}
+
+/* Page subtitles and section headings */
+.articles-page h2,
+.events-page h2,
+.research-page h2,
+.team-page h2,
+.join-page h2 {
+  font-family: var(--epl-heading-font);
+  font-size: var(--epl-subtitle-size);
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  color: var(--epl-heading-color);
+}
+
+/* Smaller section headings */
+.articles-page h3,
+.events-page h3,
+.research-page h3,
+.team-page h3,
+.join-page h3 {
+  font-family: var(--epl-body-font);
+  font-size: var(--epl-section-size);
+  font-weight: 650;
+  line-height: 1.4;
+  color: var(--epl-heading-color);
+}
+
+/* Card titles */
+.articles-page h4,
+.events-page h4,
+.research-page h4,
+.team-page h4,
+.join-page h4 {
+  font-family: var(--epl-body-font);
+  font-size: var(--epl-card-title-size);
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+/* All body text */
+.articles-page,
+.events-page,
+.research-page,
+.team-page,
+.join-page {
+  font-family: var(--epl-body-font);
+}
+
+/* Mobile typography */
+@media (max-width: 760px) {
+  :root {
+    --epl-title-size: 34px;
+    --epl-subtitle-size: 23px;
+    --epl-section-size: 19px;
+    --epl-card-title-size: 17px;
+  }
+}
