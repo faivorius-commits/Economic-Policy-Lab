@@ -1428,3 +1428,26 @@
     font-size: 18px;
   }
 }
+/* =====================================
+   CONSISTENT PAGE TITLE — MATCH HOME
+   ===================================== */
+
+.articles-intro h1,
+.team-page h1,
+.join-page h1,
+.events-page h1 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(42px, 5.1vw, 64px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+}
+
+@media (max-width: 760px) {
+  .articles-intro h1,
+  .team-page h1,
+  .join-page h1,
+  .events-page h1 {
+    font-size: clamp(38px, 10vw, 52px);
+  }
+}
