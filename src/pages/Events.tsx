@@ -2,12 +2,12 @@
 import { useState } from "react";
 
 const event = {
-  title: "Visit to the Indonesia Stock Exchange (BEI)",
+  title: "Capital Market Summit & Expo (CMSE) 2025",
   year: "2025",
-  date: "Early 2025",
-  location: "Indonesia Stock Exchange (BEI), Jakarta",
+  date: "17–18 October 2025",
+  location: "Indonesia Stock Exchange (IDX) Building, Jakarta, Indonesia",
   description:
-    "A visit to the Indonesia Stock Exchange (BEI) in early 2025, offering an opportunity to explore the capital market environment and meet one of BEI's directors.",
+    "Economic Policy Lab (EPL) members attended the Capital Market Summit & Expo (CMSE), jointly organized by the Indonesia Stock Exchange (IDX), the Indonesian Clearing and Guarantee Corporation (KPEI), and the Indonesian Central Securities Depository (KSEI), with support from the Financial Services Authority (OJK). During the event, members gained insights into improving capital market investment accessibility for various segments of society. They also engaged in discussions with representatives from securities companies and exchange members through their exhibition booths.",
   cover: "/images/events/event1-doc1.jpg",
   documents: [
     "/images/events/event1-doc1.jpg",
