@@ -16,6 +16,23 @@ const event = {
     "/images/events/event1-doc4.jpg",
     "/images/events/event1-doc5.jpg",
   ],
+},
+{
+  title: "Indonesia Accounting Fair (IAF) – Case Study Workshop",
+  year: "2026",
+  date: "October 25, 2026",
+  location: "Cilandak-South Jakarta, Indonesia",
+  description: "Economic Policy Lab (EPL) was invited to participate in a workshop as part of the Indonesia Accounting Fair (IAF), organized by students of the Accounting Department, Faculty of Economics and Business, Universitas Indonesia. During the session, EPL members had the opportunity to present their case study solutions and share ideas on personal financial management strategies tailored to young people.",
+  cover: "/images/events/event2-doc1.jpg",
+  documents: [
+    "/images/events/event2-doc1.jpg",
+    "/images/events/event2-doc2.jpg",
+    "/images/events/event2-doc3.jpg",
+    "/images/events/event2-doc4.jpg",
+    "/images/events/event2-doc5.jpg",
+    "/images/events/event2-doc6.jpg",
+    "/images/events/event2-doc7.jpg",
+  ],   
 };
 
 export default function Events() {
@@ -45,7 +62,7 @@ export default function Events() {
               </div>
 
               <div className="event-meta">
-                <h2 className="event-title">{event.title}</h3>
+                <h3 className="event-title">{event.title}</h3>
                 <span>{event.date}</span>
                 <span>{event.location}</span>
               </div>
