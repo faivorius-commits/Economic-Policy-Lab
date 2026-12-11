@@ -1,3 +1,4 @@
+
 import { useState } from "react";
 
 type Event = {
@@ -49,7 +50,7 @@ const events: Event[] = [
 
 export default function Events() {
   const [selectedEvent, setSelectedEvent] = useState<Event | null>(null);
-  
+
   return (
     <main className="events-page">
       {!selectedEvent ? (
@@ -62,28 +63,29 @@ export default function Events() {
               through moments of learning and collaboration.
             </p>
           </section>
-          <section className="events-list">
-  {events.map((event) => (
-    <button
-      className="event-card"
-      key={event.title}
-      onClick={() => setSelectedEvent(event)}
-    >
-      <div className="event-cover">
-        <img src={event.cover} alt={event.title} />
-        <span className="event-year">{event.year}</span>
-      </div>
 
-      <div className="event-meta">
-        <h3 className="event-title">{event.title}</h3>
-        <span>{event.date}</span>
-        <span>{event.location}</span>
-      </div>
-    </button>
-    ))}
-    </section>
+          <section className="events-list">
+            {events.map((event) => (
+              <button
+                className="event-card"
+                key={event.title}
+                onClick={() => setSelectedEvent(event)}
+              >
+                <div className="event-cover">
+                  <img src={event.cover} alt={event.title} />
+                  <span className="event-year">{event.year}</span>
+                </div>
+
+                <div className="event-meta">
+                  <h3 className="event-title">{event.title}</h3>
+                  <span>{event.date}</span>
+                  <span>{event.location}</span>
+                </div>
+              </button>
+            ))}
+          </section>
         </>
-           ) : (
+      ) : (
         <section className="event-detail">
           <button
             className="event-back"
@@ -119,3 +121,6 @@ export default function Events() {
           </div>
         </section>
       )}
+    </main>
+  );
+}
