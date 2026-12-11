@@ -1,43 +1,55 @@
-
 import { useState } from "react";
 
-const event = {
-  title: "Capital Market Summit & Expo (CMSE) 2025",
-  year: "2025",
-  date: "17–18 October 2025",
-  location: "Indonesia Stock Exchange (IDX) Building, Jakarta, Indonesia",
-  description:
-    "Economic Policy Lab (EPL) members attended the Capital Market Summit & Expo (CMSE), jointly organized by the Indonesia Stock Exchange (IDX), the Indonesian Clearing and Guarantee Corporation (KPEI), and the Indonesian Central Securities Depository (KSEI), with support from the Financial Services Authority (OJK). During the event, members gained insights into improving capital market investment accessibility for various segments of society. They also engaged in discussions with representatives from securities companies and exchange members through their exhibition booths.",
-  cover: "/images/events/event1-doc1.jpg",
-  documents: [
-    "/images/events/event1-doc1.jpg",
-    "/images/events/event1-doc2.jpg",
-    "/images/events/event1-doc3.jpg",
-    "/images/events/event1-doc4.jpg",
-    "/images/events/event1-doc5.jpg",
-  ],
-},
-{
-  title: "Indonesia Accounting Fair (IAF) – Case Study Workshop",
-  year: "2026",
-  date: "October 25, 2026",
-  location: "Cilandak-South Jakarta, Indonesia",
-  description: "Economic Policy Lab (EPL) was invited to participate in a workshop as part of the Indonesia Accounting Fair (IAF), organized by students of the Accounting Department, Faculty of Economics and Business, Universitas Indonesia. During the session, EPL members had the opportunity to present their case study solutions and share ideas on personal financial management strategies tailored to young people.",
-  cover: "/images/events/event2-doc1.jpg",
-  documents: [
-    "/images/events/event2-doc1.jpg",
-    "/images/events/event2-doc2.jpg",
-    "/images/events/event2-doc3.jpg",
-    "/images/events/event2-doc4.jpg",
-    "/images/events/event2-doc5.jpg",
-    "/images/events/event2-doc6.jpg",
-    "/images/events/event2-doc7.jpg",
-  ],   
+type Event = {
+  title: string;
+  year: string;
+  date: string;
+  location: string;
+  description: string;
+  cover: string;
+  documents: string[];
 };
 
-export default function Events() {
-  const [selectedEvent, setSelectedEvent] = useState(false);
+const events: Event[] = [
+  {
+    title: "Capital Market Summit & Expo (CMSE) 2025",
+    year: "2025",
+    date: "17–18 October 2025",
+    location: "Indonesia Stock Exchange (IDX) Building, Jakarta, Indonesia",
+    description:
+      "Economic Policy Lab (EPL) members attended the Capital Market Summit & Expo (CMSE), jointly organized by the Indonesia Stock Exchange (IDX), the Indonesian Clearing and Guarantee Corporation (KPEI), and the Indonesian Central Securities Depository (KSEI), with support from the Financial Services Authority (OJK). During the event, members gained insights into improving capital market investment accessibility for various segments of society. They also engaged in discussions with representatives from securities companies and exchange members through their exhibition booths.",
+    cover: "/images/events/event1-doc1.jpg",
+    documents: [
+      "/images/events/event1-doc1.jpg",
+      "/images/events/event1-doc2.jpg",
+      "/images/events/event1-doc3.jpg",
+      "/images/events/event1-doc4.jpg",
+      "/images/events/event1-doc5.jpg",
+    ],
+  },
+  {
+    title: "Indonesia Accounting Fair (IAF) – Case Study Workshop",
+    year: "2026",
+    date: "October 25, 2026",
+    location: "Cilandak, South Jakarta, Indonesia",
+    description:
+      "Economic Policy Lab (EPL) was invited to participate in a workshop as part of the Indonesia Accounting Fair (IAF), organized by students of the Accounting Department, Faculty of Economics and Business, Universitas Indonesia. During the session, EPL members had the opportunity to present their case study solutions and share ideas on personal financial management strategies tailored to young people.",
+    cover: "/images/events/event2-doc1.jpg",
+    documents: [
+      "/images/events/event2-doc1.jpg",
+      "/images/events/event2-doc2.jpg",
+      "/images/events/event2-doc3.jpg",
+      "/images/events/event2-doc4.jpg",
+      "/images/events/event2-doc5.jpg",
+      "/images/events/event2-doc6.jpg",
+      "/images/events/event2-doc7.jpg",
+    ],
+  },
+];
 
+export default function Events() {
+  const [selectedEvent, setSelectedEvent] = useState<Event | null>(null);
+  
   return (
     <main className="events-page">
       {!selectedEvent ? (
@@ -52,22 +64,25 @@ export default function Events() {
           </section>
 
           <section className="events-list">
-            <button
-              className="event-card"
-              onClick={() => setSelectedEvent(true)}
-            >
-              <div className="event-cover">
-                <img src={event.cover} alt="Visit to BEI" />
-                <span className="event-year">{event.year}</span>
-              </div>
+  {events.map((event) => (
+    <button
+      className="event-card"
+      key={event.title}
+      onClick={() => setSelectedEvent(event)}
+    >
+      <div className="event-cover">
+        <img src={event.cover} alt={event.title} />
+        <span className="event-year">{event.year}</span>
+      </div>
 
-              <div className="event-meta">
-                <h3 className="event-title">{event.title}</h3>
-                <span>{event.date}</span>
-                <span>{event.location}</span>
-              </div>
-            </button>
-          </section>
+      <div className="event-meta">
+        <h3 className="event-title">{event.title}</h3>
+        <span>{event.date}</span>
+        <span>{event.location}</span>
+      </div>
+    </button>
+    ))}
+    </section>
         </>
       ) : (
         <section className="event-detail">
