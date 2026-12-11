@@ -84,32 +84,32 @@ export default function Events() {
     ))}
     </section>
         </>
-      ) : (
+           ) : (
         <section className="event-detail">
           <button
             className="event-back"
-            onClick={() => setSelectedEvent(false)}
+            onClick={() => setSelectedEvent(null)}
           >
             ← Back to Events
           </button>
 
           <span className="events-eyebrow">
-            {event.year} · EVENT DOCUMENTATION
+            {selectedEvent.year} · EVENT DOCUMENTATION
           </span>
 
-          <h1>{event.title}</h1>
+          <h1>{selectedEvent.title}</h1>
 
           <div className="event-information">
-            <span>{event.date}</span>
-            <span>{event.location}</span>
+            <span>{selectedEvent.date}</span>
+            <span>{selectedEvent.location}</span>
           </div>
 
           <p className="event-description">
-            {event.description}
+            {selectedEvent.description}
           </p>
 
           <div className="event-gallery">
-            {event.documents.map((image, index) => (
+            {selectedEvent.documents.map((image, index) => (
               <img
                 key={image}
                 src={image}
@@ -120,6 +120,3 @@ export default function Events() {
           </div>
         </section>
       )}
-    </main>
-  );
-}
