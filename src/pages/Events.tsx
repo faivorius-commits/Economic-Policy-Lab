@@ -62,7 +62,6 @@ export default function Events() {
               through moments of learning and collaboration.
             </p>
           </section>
-
           <section className="events-list">
   {events.map((event) => (
     <button
