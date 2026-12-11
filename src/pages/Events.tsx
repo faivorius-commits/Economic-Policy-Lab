@@ -45,6 +45,7 @@ export default function Events() {
               </div>
 
               <div className="event-meta">
+                <h2 className="event-title">{event.title}</h3>
                 <span>{event.date}</span>
                 <span>{event.location}</span>
               </div>
