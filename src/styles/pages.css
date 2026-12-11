@@ -1469,3 +1469,10 @@
   color: #A995C8;
   font-weight: 600;
 }
+.event-title {
+  margin: 0 0 4px;
+  color: #172b45;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.4;
+}
