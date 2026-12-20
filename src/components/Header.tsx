@@ -43,7 +43,7 @@ const navigation = [
             <span className="brand-rest">olicy</span>
             {" "}
             <span className="brand-letter-l">L</span>
-            <span className="brand-rest">abs</span>
+            <span className="brand-rest">ab</span>
           </span>
         </Link>
 
