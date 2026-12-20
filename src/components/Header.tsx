@@ -27,12 +27,12 @@ const navigation = [
         <Link
           to="/"
           className="brand"
-          aria-label="Economic Policy Labs home"
+          aria-label="Economic Policy Lab home"
         >
           <img
             className="brand-logo"
             src="/epl-logo.jpg"
-            alt="Economic Policy Labs logo"
+            alt="Economic Policy Lab logo"
           />
 
           <span className="brand-name" style={wordmarkStyle}>
