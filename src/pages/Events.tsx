@@ -30,7 +30,7 @@ const events: Event[] = [
   {
     title: "Indonesia Accounting Fair (IAF) – Case Study Workshop",
     year: "2026",
-    date: "October 25, 2026",
+    date: "October 25, 2025",
     location: "Cilandak, South Jakarta, Indonesia",
     description:
       "Economic Policy Lab (EPL) was invited to participate in a workshop as part of the Indonesia Accounting Fair (IAF), organized by students of the Accounting Department, Faculty of Economics and Business, Universitas Indonesia. During the session, EPL members had the opportunity to present their case study solutions and share ideas on personal financial management strategies tailored to young people.",
