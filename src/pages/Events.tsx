@@ -29,7 +29,7 @@ const events: Event[] = [
   },
   {
     title: "Indonesia Accounting Fair (IAF) – Case Study Workshop",
-    year: "2026",
+    year: "2025",
     date: "October 25, 2025",
     location: "Cilandak, South Jakarta, Indonesia",
     description:
